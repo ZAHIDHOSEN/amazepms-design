@@ -60,11 +60,11 @@ export default function Hero() {
           className="absolute -bottom-40 -right-24 h-137.5 w-137.5 rounded-full bg-cyan-500/20 blur-[130px]"
         />
  
-        {/* Fade to bottom for smooth section transition */}
+        {/*  bottom for smooth section transition */}
         <div className="absolute bottom-0 left-0 right-0 h-40 bg-linear-to-t from-slate-950 to-transparent" />
       </div>
  
-      {/* ---------- Content ---------- */}
+      {/* Content */}
       <motion.div
         variants={containerVariant}
         initial="hidden"
