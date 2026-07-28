@@ -1,8 +1,8 @@
 "use client";
 import Link from "next/link";
-import Logo from "./Logo";
+import Logo from "../shared/Logo";
 import { navLinks } from "@/constants/navLink";
-import MobileMenu from "./MobileMenu";
+import MobileMenu from "../shared/MobileMenu";
 
 
 export default function Navbar() {
