@@ -8,7 +8,7 @@ export const navLinks = [
     href: "/about",
   },
   {
-    label: "services",
+    label: "Services",
     href: "/services",
   },
  {
