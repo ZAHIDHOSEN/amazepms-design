@@ -1,6 +1,7 @@
 "use client"
 import { ArrowRight, Building2, ShieldCheck, Sparkles, Users } from "lucide-react";
 import {motion} from "framer-motion"
+import Link from "next/link";
 
 
 
@@ -116,10 +117,12 @@ export default function Hero() {
             <ArrowRight className="relative z-10 h-4 w-4 transition-transform group-hover:translate-x-1" />
           </button>
  
+         <Link href={`/services`}>
           <button className="rounded-xl border border-white/10 bg-slate-900/70 px-7 py-3.5 font-medium
            text-white backdrop-blur-xl transition-colors hover:bg-slate-800">
             Explore Our Services
           </button>
+         </Link>
         </motion.div>
  
         {/* * Stat cards  * */}
