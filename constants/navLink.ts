@@ -4,15 +4,20 @@ export const navLinks = [
     href: "/"
   },
   {
-    label: "About",
+    label: "About Us",
     href: "/about",
   },
   {
     label: "Services",
     href: "/services",
   },
+  {
+    label: "Recruitments",
+    href: "/recruitments"
+
+  },
  {
-    label: "Contact",
+    label: "Contact Us",
     href: "/contact",
   },
 ];

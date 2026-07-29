@@ -25,7 +25,9 @@ const values = [
 
 export default function AboutPage() {
   return (
+    
      <main className="bg-slate-950">
+   
 
       {/* Hero */}
       <section className="py-28">

@@ -29,14 +29,6 @@ export default function Navbar() {
 
         {/* Right Side */}
         <div className="flex items-center gap-4">
-          {/* <Link
-            href="#contact"
-            className="hidden rounded-xl bg-indigo-600 px-5 py-2.5 text-sm font-semibold
-             text-white transition-all duration-300 hover:scale-105 hover:bg-indigo-700 lg:inline-flex"
-          >
-            Book Demo
-          </Link> */}
-
           <MobileMenu />
         </div>
       </div>

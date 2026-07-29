@@ -25,12 +25,6 @@ export default function MobileMenu() {
             </Link>
           ))}
 
-          <Link
-            href="/contact"
-            className="mt-4 rounded-xl bg-indigo-600 px-5 py-3 text-center font-medium text-white hover:bg-indigo-700"
-          >
-            Get Demo
-          </Link>
         </div>
       </SheetContent>
     </Sheet>
