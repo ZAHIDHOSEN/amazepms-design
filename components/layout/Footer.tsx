@@ -50,7 +50,7 @@ export default function Footer() {
           <div>
             <Link href="/" className="text-2xl font-bold text-white">
               Amaze
-              <span className="text-cyan-400">PMS</span>
+              <span className="text-indigo-500">PMS</span>
             </Link>
 
             <p className="mt-5 text-slate-400 leading-7">
